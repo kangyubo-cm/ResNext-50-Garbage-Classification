@@ -1,0 +1,4 @@
+# CPU / CUDA 开发环境使用；昇腾环境请不要安装本文件里的 torch。
+-r requirements.txt
+torch>=2.1
+torchvision>=0.16

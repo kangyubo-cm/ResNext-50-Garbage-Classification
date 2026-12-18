@@ -1,0 +1,31 @@
+# 作业2 最终训练：上传与运行说明（给康育博）
+
+## 你只需要做 3 步
+
+### 第 1 步：上传
+打开昇腾 Notebook 的 JupyterLab（hw2-resnext50）。
+在左侧文件浏览器进入 `/home/ma-user/work`（默认根目录即可），
+把本 tar.gz 拖进去上传。
+
+### 第 2 步：粘贴这一行命令并回车（Terminal 里执行）
+```bash
+cd ~/work/improve_v2 && tar xzf ~/work/final_bundle.tar.gz && nohup /home/ma-user/anaconda3/envs/PyTorch-2.7.1/bin/python final_run.py > final_run.log 2>&1 & sleep 3; tail -f final_run.log
+```
+（如果 tar 报错说找不到文件，说明你上传进了 improve_v2 里面，
+改用：`cd ~/work/improve_v2 && tar xzf final_bundle.tar.gz && nohup /home/ma-user/anaconda3/envs/PyTorch-2.7.1/bin/python final_run.py > final_run.log 2>&1 & sleep 3; tail -f final_run.log`）
+
+脚本会自动等待 queue7 跑完（不会打断它），然后自动依次训练
+final_orig（原始标签）→ 移动 74 张训练集图片 → final_clean（清理标签）
+→ 评估测试集 → 画图 → 打包。全程约 30~40 分钟（不含等 queue7 的时间）。
+
+### 第 3 步：跑完后下载结果包
+日志最后出现 `DONE.` 后，在文件浏览器进入
+`/home/ma-user/work/final_results.tar.gz`，右键 Download，
+把它放到 `C:\Users\33614\Desktop\大作业\人工智能算法基础\作业\作业2\` 文件夹里，
+然后告诉我"下载好了"。
+
+## 注意
+- 不要关机、不要重启 Notebook，跑完也不要关（等我核对完结果再说）。
+- 中途想看进度：`tail -f ~/work/improve_v2/final_run.log`（Ctrl+C 退出 tail 不影响训练）。
+- 如果报错停了，把 `final_run.log` 最后 50 行复制给我。
+- 结果包里不含 checkpoint（约 211MB x 2 在根盘 /home/ma-user/hw2_runs/final/）。

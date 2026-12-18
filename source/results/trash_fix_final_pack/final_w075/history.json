@@ -1,0 +1,242 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.337,
+    "train_top1": 40.75,
+    "seconds": 12.9
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.8634,
+    "train_top1": 56.75,
+    "seconds": 13.0
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.8515,
+    "train_top1": 54.37,
+    "seconds": 12.9
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.7688,
+    "train_top1": 51.16,
+    "seconds": 12.9
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.7143,
+    "train_top1": 50.86,
+    "seconds": 12.9
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.6756,
+    "train_top1": 55.38,
+    "seconds": 12.9
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.6119,
+    "train_top1": 46.77,
+    "seconds": 12.8
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.6691,
+    "train_top1": 48.53,
+    "seconds": 13.2
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.6291,
+    "train_top1": 54.11,
+    "seconds": 13.0
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.6181,
+    "train_top1": 53.89,
+    "seconds": 12.8
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.5795,
+    "train_top1": 66.99,
+    "seconds": 13.0
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.5727,
+    "train_top1": 57.54,
+    "seconds": 13.1
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.6121,
+    "train_top1": 56.7,
+    "seconds": 12.8
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.5901,
+    "train_top1": 63.25,
+    "seconds": 12.9
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.6522,
+    "train_top1": 52.35,
+    "seconds": 12.7
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.5632,
+    "train_top1": 66.24,
+    "seconds": 13.0
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.5273,
+    "train_top1": 51.52,
+    "seconds": 12.9
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.549,
+    "train_top1": 56.35,
+    "seconds": 12.8
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.5677,
+    "train_top1": 59.91,
+    "seconds": 12.7
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.5689,
+    "train_top1": 60.84,
+    "seconds": 12.8
+  },
+  {
+    "epoch": 21,
+    "train_loss": 0.5205,
+    "train_top1": 53.63,
+    "seconds": 13.0
+  },
+  {
+    "epoch": 22,
+    "train_loss": 0.511,
+    "train_top1": 58.46,
+    "seconds": 12.8
+  },
+  {
+    "epoch": 23,
+    "train_loss": 0.5193,
+    "train_top1": 60.26,
+    "seconds": 12.7
+  },
+  {
+    "epoch": 24,
+    "train_loss": 0.467,
+    "train_top1": 69.01,
+    "seconds": 13.0
+  },
+  {
+    "epoch": 25,
+    "train_loss": 0.5608,
+    "train_top1": 59.65,
+    "seconds": 12.8
+  },
+  {
+    "epoch": 26,
+    "train_loss": 0.5235,
+    "train_top1": 56.79,
+    "seconds": 12.8
+  },
+  {
+    "epoch": 27,
+    "train_loss": 0.5182,
+    "train_top1": 57.54,
+    "seconds": 12.7
+  },
+  {
+    "epoch": 28,
+    "train_loss": 0.4557,
+    "train_top1": 65.58,
+    "seconds": 12.7
+  },
+  {
+    "epoch": 29,
+    "train_loss": 0.4483,
+    "train_top1": 63.47,
+    "seconds": 12.8
+  },
+  {
+    "epoch": 30,
+    "train_loss": 0.5131,
+    "train_top1": 58.11,
+    "seconds": 12.7
+  },
+  {
+    "epoch": 31,
+    "train_loss": 0.5167,
+    "train_top1": 55.87,
+    "seconds": 12.8
+  },
+  {
+    "epoch": 32,
+    "train_loss": 0.5625,
+    "train_top1": 62.86,
+    "seconds": 12.9
+  },
+  {
+    "epoch": 33,
+    "train_loss": 0.5108,
+    "train_top1": 65.67,
+    "seconds": 12.8
+  },
+  {
+    "epoch": 34,
+    "train_loss": 0.5442,
+    "train_top1": 62.68,
+    "seconds": 12.9
+  },
+  {
+    "epoch": 35,
+    "train_loss": 0.493,
+    "train_top1": 62.86,
+    "seconds": 12.9
+  },
+  {
+    "epoch": 36,
+    "train_loss": 0.4788,
+    "train_top1": 50.99,
+    "seconds": 12.8
+  },
+  {
+    "epoch": 37,
+    "train_loss": 0.4468,
+    "train_top1": 70.46,
+    "seconds": 12.7
+  },
+  {
+    "epoch": 38,
+    "train_loss": 0.5051,
+    "train_top1": 58.77,
+    "seconds": 13.1
+  },
+  {
+    "epoch": 39,
+    "train_loss": 0.4548,
+    "train_top1": 71.96,
+    "seconds": 12.9
+  },
+  {
+    "epoch": 40,
+    "train_loss": 0.4762,
+    "train_top1": 60.22,
+    "seconds": 12.9
+  }
+]

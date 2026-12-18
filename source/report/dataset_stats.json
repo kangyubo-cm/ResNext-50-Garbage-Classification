@@ -1,0 +1,37 @@
+{
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "train": {
+    "cardboard": 363,
+    "glass": 451,
+    "metal": 369,
+    "paper": 535,
+    "plastic": 434,
+    "trash": 123
+  },
+  "test": {
+    "cardboard": 40,
+    "glass": 50,
+    "metal": 41,
+    "paper": 59,
+    "plastic": 48,
+    "trash": 14
+  },
+  "total": {
+    "cardboard": 403,
+    "glass": 501,
+    "metal": 410,
+    "paper": 594,
+    "plastic": 482,
+    "trash": 137
+  },
+  "train_total": 2275,
+  "test_total": 252,
+  "all_total": 2527
+}

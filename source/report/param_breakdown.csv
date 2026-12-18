@@ -1,0 +1,9 @@
+module,params,size_mb_float32
+conv1,9536,0.036
+maxpool,0,0.0
+layer1,516960,1.972
+layer2,2694598,10.279
+layer3,14635974,55.832
+layer4,34757475,132.589
+avgpool,0,0.0
+fc,12294,0.047

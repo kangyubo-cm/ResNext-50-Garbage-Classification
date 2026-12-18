@@ -1,0 +1,729 @@
+nohup: ignoring input
+QUEUE7 START Sat Dec 12 07:53:37 PM CST 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sde        4.9G  4.0G  925M  82% /home/ma-user/work
+overlay          50G  2.4G   48G   5% /
+moved features.npz
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sde        4.9G  3.9G  1.1G  79% /home/ma-user/work
+=== Q7 KFOLD scale+degrade Sat Dec 12 07:53:38 PM CST 2026
+/home/ma-user/anaconda3/envs/PyTorch-2.7.1/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-8.5.2 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/anaconda3/envs/PyTorch-2.7.1/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-8.5.2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/anaconda3/envs/PyTorch-2.7.1/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-8.5.2 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/anaconda3/envs/PyTorch-2.7.1/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-8.5.2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+device npu:0 args {'output_dir': 'runs/q7_kfold_scale', 'ckpt_root': '/home/ma-user/hw2_runs/q7_kfold_scale', 'epochs': 28, 'batch_size': 32, 'lr': 0.0003, 'weight_decay': 0.05, 'label_smoothing': 0.05, 'img_size': 224, 'seed': 42, 'folds': 5, 'workers': 4, 'scale_lo': 0.3, 'cutmix': 0.0, 'cutmix_prob': 0.5}
+FOLD 0 train=1818 val=457
+loaded local ImageNet weights: /home/ma-user/work/improve_v2/pretrained/resnet50-11ad3fa6.pth
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/opp/built-in/op_impl/ai_core/tbe/impl/ops_legacy/dynamic/gelu_grad_v2.py:96: SyntaxWarning: invalid escape sequence '\h'
+  """
+/usr/local/Ascend/cann-8.5.2/opp/built-in/op_impl/ai_core/tbe/impl/ops_legacy/dynamic/gelu_grad_v2.py:156: SyntaxWarning: invalid escape sequence '\h'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+{'fold': 0, 'epoch': 1, 'train_loss': 1.3595, 'train_top1': 54.07, 'val_top1': 73.96, 'seconds': 40.0}
+  fold 0 new best val 73.96
+{'fold': 0, 'epoch': 2, 'train_loss': 0.9852, 'train_top1': 70.02, 'val_top1': 70.9, 'seconds': 11.5}
+{'fold': 0, 'epoch': 3, 'train_loss': 0.8979, 'train_top1': 72.06, 'val_top1': 84.25, 'seconds': 12.0}
+  fold 0 new best val 84.25
+{'fold': 0, 'epoch': 4, 'train_loss': 0.825, 'train_top1': 75.58, 'val_top1': 85.56, 'seconds': 11.5}
+  fold 0 new best val 85.56
+{'fold': 0, 'epoch': 5, 'train_loss': 0.7596, 'train_top1': 78.33, 'val_top1': 87.31, 'seconds': 11.6}
+  fold 0 new best val 87.31
+{'fold': 0, 'epoch': 6, 'train_loss': 0.6856, 'train_top1': 81.46, 'val_top1': 88.62, 'seconds': 11.7}
+  fold 0 new best val 88.62
+{'fold': 0, 'epoch': 7, 'train_loss': 0.6455, 'train_top1': 83.39, 'val_top1': 89.5, 'seconds': 11.5}
+  fold 0 new best val 89.50
+{'fold': 0, 'epoch': 8, 'train_loss': 0.6175, 'train_top1': 84.6, 'val_top1': 91.03, 'seconds': 11.5}
+  fold 0 new best val 91.03
+{'fold': 0, 'epoch': 9, 'train_loss': 0.5957, 'train_top1': 85.48, 'val_top1': 89.93, 'seconds': 12.0}
+{'fold': 0, 'epoch': 10, 'train_loss': 0.5595, 'train_top1': 86.41, 'val_top1': 89.06, 'seconds': 12.1}
+{'fold': 0, 'epoch': 11, 'train_loss': 0.5587, 'train_top1': 87.73, 'val_top1': 93.65, 'seconds': 11.7}
+  fold 0 new best val 93.65
+{'fold': 0, 'epoch': 12, 'train_loss': 0.515, 'train_top1': 89.6, 'val_top1': 91.03, 'seconds': 11.5}
+{'fold': 0, 'epoch': 13, 'train_loss': 0.495, 'train_top1': 89.99, 'val_top1': 93.44, 'seconds': 11.6}
+{'fold': 0, 'epoch': 14, 'train_loss': 0.4527, 'train_top1': 92.46, 'val_top1': 93.87, 'seconds': 11.7}
+  fold 0 new best val 93.87
+{'fold': 0, 'epoch': 15, 'train_loss': 0.4478, 'train_top1': 91.97, 'val_top1': 93.87, 'seconds': 11.6}
+{'fold': 0, 'epoch': 16, 'train_loss': 0.4298, 'train_top1': 92.35, 'val_top1': 94.97, 'seconds': 11.6}
+  fold 0 new best val 94.97
+{'fold': 0, 'epoch': 17, 'train_loss': 0.4047, 'train_top1': 93.4, 'val_top1': 94.75, 'seconds': 11.5}
+{'fold': 0, 'epoch': 18, 'train_loss': 0.3918, 'train_top1': 94.33, 'val_top1': 94.75, 'seconds': 11.5}
+{'fold': 0, 'epoch': 19, 'train_loss': 0.3865, 'train_top1': 94.77, 'val_top1': 94.97, 'seconds': 11.4}
+{'fold': 0, 'epoch': 20, 'train_loss': 0.3739, 'train_top1': 94.61, 'val_top1': 94.09, 'seconds': 11.4}
+{'fold': 0, 'epoch': 21, 'train_loss': 0.3558, 'train_top1': 95.76, 'val_top1': 95.19, 'seconds': 11.8}
+  fold 0 new best val 95.19
+{'fold': 0, 'epoch': 22, 'train_loss': 0.3458, 'train_top1': 96.09, 'val_top1': 95.19, 'seconds': 11.7}
+{'fold': 0, 'epoch': 23, 'train_loss': 0.3527, 'train_top1': 95.49, 'val_top1': 94.53, 'seconds': 11.9}
+{'fold': 0, 'epoch': 24, 'train_loss': 0.349, 'train_top1': 95.43, 'val_top1': 96.06, 'seconds': 11.5}
+  fold 0 new best val 96.06
+{'fold': 0, 'epoch': 25, 'train_loss': 0.3427, 'train_top1': 96.26, 'val_top1': 96.06, 'seconds': 11.6}
+{'fold': 0, 'epoch': 26, 'train_loss': 0.3294, 'train_top1': 96.75, 'val_top1': 95.62, 'seconds': 11.6}
+{'fold': 0, 'epoch': 27, 'train_loss': 0.3423, 'train_top1': 96.2, 'val_top1': 95.84, 'seconds': 11.6}
+{'fold': 0, 'epoch': 28, 'train_loss': 0.3397, 'train_top1': 96.31, 'val_top1': 96.06, 'seconds': 11.5}
+Warning: The current version of the file storing weights is old, and it is relanded due to internal bug of torch and compatibility issue. We will deprecate the loading support for this type of file in the future, please use newer torch to re-store the weight file.
+FOLD_DONE 0 best_epoch 24 best_val 96.06 val_tta 96.28
+FOLD 1 train=1819 val=456
+loaded local ImageNet weights: /home/ma-user/work/improve_v2/pretrained/resnet50-11ad3fa6.pth
+{'fold': 1, 'epoch': 1, 'train_loss': 1.4113, 'train_top1': 52.17, 'val_top1': 78.51, 'seconds': 11.7}
+  fold 1 new best val 78.51
+{'fold': 1, 'epoch': 2, 'train_loss': 0.9694, 'train_top1': 71.14, 'val_top1': 76.32, 'seconds': 11.6}
+{'fold': 1, 'epoch': 3, 'train_loss': 0.9545, 'train_top1': 69.38, 'val_top1': 83.33, 'seconds': 11.6}
+  fold 1 new best val 83.33
+{'fold': 1, 'epoch': 4, 'train_loss': 0.81, 'train_top1': 76.36, 'val_top1': 78.29, 'seconds': 11.6}
+{'fold': 1, 'epoch': 5, 'train_loss': 0.7714, 'train_top1': 78.06, 'val_top1': 83.11, 'seconds': 11.7}
+{'fold': 1, 'epoch': 6, 'train_loss': 0.7283, 'train_top1': 80.37, 'val_top1': 84.43, 'seconds': 11.8}
+  fold 1 new best val 84.43
+{'fold': 1, 'epoch': 7, 'train_loss': 0.6585, 'train_top1': 82.79, 'val_top1': 92.54, 'seconds': 11.7}
+  fold 1 new best val 92.54
+{'fold': 1, 'epoch': 8, 'train_loss': 0.6122, 'train_top1': 84.77, 'val_top1': 91.01, 'seconds': 12.0}
+{'fold': 1, 'epoch': 9, 'train_loss': 0.593, 'train_top1': 85.38, 'val_top1': 90.35, 'seconds': 11.8}
+{'fold': 1, 'epoch': 10, 'train_loss': 0.5711, 'train_top1': 86.64, 'val_top1': 91.01, 'seconds': 11.8}
+{'fold': 1, 'epoch': 11, 'train_loss': 0.5259, 'train_top1': 88.18, 'val_top1': 91.45, 'seconds': 12.1}
+{'fold': 1, 'epoch': 12, 'train_loss': 0.5066, 'train_top1': 89.94, 'val_top1': 93.42, 'seconds': 11.7}
+  fold 1 new best val 93.42
+{'fold': 1, 'epoch': 13, 'train_loss': 0.4952, 'train_top1': 90.32, 'val_top1': 93.42, 'seconds': 11.5}
+{'fold': 1, 'epoch': 14, 'train_loss': 0.4655, 'train_top1': 91.2, 'val_top1': 94.08, 'seconds': 12.0}
+  fold 1 new best val 94.08
+{'fold': 1, 'epoch': 15, 'train_loss': 0.4652, 'train_top1': 91.37, 'val_top1': 94.52, 'seconds': 11.8}
+  fold 1 new best val 94.52
+{'fold': 1, 'epoch': 16, 'train_loss': 0.4514, 'train_top1': 91.48, 'val_top1': 94.96, 'seconds': 11.8}
+  fold 1 new best val 94.96
+{'fold': 1, 'epoch': 17, 'train_loss': 0.3999, 'train_top1': 94.67, 'val_top1': 94.3, 'seconds': 11.8}
+{'fold': 1, 'epoch': 18, 'train_loss': 0.3929, 'train_top1': 94.01, 'val_top1': 94.74, 'seconds': 11.8}
+{'fold': 1, 'epoch': 19, 'train_loss': 0.3962, 'train_top1': 93.95, 'val_top1': 95.18, 'seconds': 11.5}
+  fold 1 new best val 95.18
+{'fold': 1, 'epoch': 20, 'train_loss': 0.3762, 'train_top1': 94.61, 'val_top1': 95.39, 'seconds': 11.7}
+  fold 1 new best val 95.39
+{'fold': 1, 'epoch': 21, 'train_loss': 0.3721, 'train_top1': 95.27, 'val_top1': 95.61, 'seconds': 12.0}
+  fold 1 new best val 95.61
+{'fold': 1, 'epoch': 22, 'train_loss': 0.3708, 'train_top1': 95.11, 'val_top1': 95.39, 'seconds': 11.8}
+{'fold': 1, 'epoch': 23, 'train_loss': 0.3628, 'train_top1': 95.6, 'val_top1': 95.61, 'seconds': 11.6}
+{'fold': 1, 'epoch': 24, 'train_loss': 0.3591, 'train_top1': 95.49, 'val_top1': 95.18, 'seconds': 11.6}
+{'fold': 1, 'epoch': 25, 'train_loss': 0.3519, 'train_top1': 96.26, 'val_top1': 95.61, 'seconds': 11.6}
+{'fold': 1, 'epoch': 26, 'train_loss': 0.329, 'train_top1': 96.76, 'val_top1': 95.39, 'seconds': 11.6}
+{'fold': 1, 'epoch': 27, 'train_loss': 0.3378, 'train_top1': 96.21, 'val_top1': 95.83, 'seconds': 11.8}
+  fold 1 new best val 95.83
+{'fold': 1, 'epoch': 28, 'train_loss': 0.3415, 'train_top1': 96.37, 'val_top1': 96.05, 'seconds': 11.6}
+  fold 1 new best val 96.05
+FOLD_DONE 1 best_epoch 28 best_val 96.05 val_tta 96.49
+FOLD 2 train=1819 val=456
+loaded local ImageNet weights: /home/ma-user/work/improve_v2/pretrained/resnet50-11ad3fa6.pth
+{'fold': 2, 'epoch': 1, 'train_loss': 1.3687, 'train_top1': 53.66, 'val_top1': 76.32, 'seconds': 11.7}
+  fold 2 new best val 76.32
+{'fold': 2, 'epoch': 2, 'train_loss': 0.9702, 'train_top1': 71.41, 'val_top1': 78.51, 'seconds': 11.8}
+  fold 2 new best val 78.51
+{'fold': 2, 'epoch': 3, 'train_loss': 0.8706, 'train_top1': 74.71, 'val_top1': 80.26, 'seconds': 11.6}
+  fold 2 new best val 80.26
+{'fold': 2, 'epoch': 4, 'train_loss': 0.8368, 'train_top1': 75.59, 'val_top1': 82.24, 'seconds': 11.7}
+  fold 2 new best val 82.24
+{'fold': 2, 'epoch': 5, 'train_loss': 0.77, 'train_top1': 77.95, 'val_top1': 86.62, 'seconds': 12.0}
+  fold 2 new best val 86.62
+{'fold': 2, 'epoch': 6, 'train_loss': 0.6971, 'train_top1': 81.8, 'val_top1': 87.5, 'seconds': 12.5}
+  fold 2 new best val 87.50
+{'fold': 2, 'epoch': 7, 'train_loss': 0.6639, 'train_top1': 83.07, 'val_top1': 88.82, 'seconds': 12.1}
+  fold 2 new best val 88.82
+{'fold': 2, 'epoch': 8, 'train_loss': 0.6177, 'train_top1': 84.33, 'val_top1': 90.35, 'seconds': 12.2}
+  fold 2 new best val 90.35
+{'fold': 2, 'epoch': 9, 'train_loss': 0.5939, 'train_top1': 85.1, 'val_top1': 89.91, 'seconds': 12.1}
+{'fold': 2, 'epoch': 10, 'train_loss': 0.5613, 'train_top1': 87.47, 'val_top1': 91.01, 'seconds': 12.3}
+  fold 2 new best val 91.01
+{'fold': 2, 'epoch': 11, 'train_loss': 0.5327, 'train_top1': 88.89, 'val_top1': 93.2, 'seconds': 11.8}
+  fold 2 new best val 93.20
+{'fold': 2, 'epoch': 12, 'train_loss': 0.5176, 'train_top1': 88.51, 'val_top1': 91.67, 'seconds': 11.8}
+{'fold': 2, 'epoch': 13, 'train_loss': 0.4971, 'train_top1': 89.88, 'val_top1': 94.08, 'seconds': 12.0}
+  fold 2 new best val 94.08
+{'fold': 2, 'epoch': 14, 'train_loss': 0.474, 'train_top1': 90.6, 'val_top1': 92.98, 'seconds': 11.8}
+{'fold': 2, 'epoch': 15, 'train_loss': 0.4762, 'train_top1': 90.27, 'val_top1': 94.3, 'seconds': 11.8}
+  fold 2 new best val 94.30
+{'fold': 2, 'epoch': 16, 'train_loss': 0.4471, 'train_top1': 92.19, 'val_top1': 93.2, 'seconds': 11.9}
+{'fold': 2, 'epoch': 17, 'train_loss': 0.4139, 'train_top1': 93.51, 'val_top1': 93.64, 'seconds': 11.8}
+{'fold': 2, 'epoch': 18, 'train_loss': 0.4138, 'train_top1': 93.62, 'val_top1': 93.86, 'seconds': 12.5}
+{'fold': 2, 'epoch': 19, 'train_loss': 0.3879, 'train_top1': 94.39, 'val_top1': 94.96, 'seconds': 11.9}
+  fold 2 new best val 94.96
+{'fold': 2, 'epoch': 20, 'train_loss': 0.3701, 'train_top1': 95.05, 'val_top1': 94.74, 'seconds': 11.9}
+{'fold': 2, 'epoch': 21, 'train_loss': 0.3622, 'train_top1': 95.71, 'val_top1': 94.74, 'seconds': 11.7}
+{'fold': 2, 'epoch': 22, 'train_loss': 0.361, 'train_top1': 95.22, 'val_top1': 94.74, 'seconds': 11.8}
+{'fold': 2, 'epoch': 23, 'train_loss': 0.3469, 'train_top1': 96.37, 'val_top1': 95.39, 'seconds': 12.5}
+  fold 2 new best val 95.39
+{'fold': 2, 'epoch': 24, 'train_loss': 0.3335, 'train_top1': 96.65, 'val_top1': 95.39, 'seconds': 12.3}
+{'fold': 2, 'epoch': 25, 'train_loss': 0.3303, 'train_top1': 96.87, 'val_top1': 95.18, 'seconds': 12.2}
+{'fold': 2, 'epoch': 26, 'train_loss': 0.3389, 'train_top1': 96.54, 'val_top1': 94.96, 'seconds': 11.8}
+{'fold': 2, 'epoch': 27, 'train_loss': 0.3399, 'train_top1': 96.15, 'val_top1': 95.61, 'seconds': 11.7}
+  fold 2 new best val 95.61
+{'fold': 2, 'epoch': 28, 'train_loss': 0.3302, 'train_top1': 96.76, 'val_top1': 95.39, 'seconds': 12.2}
+FOLD_DONE 2 best_epoch 27 best_val 95.61 val_tta 95.18
+FOLD 3 train=1821 val=454
+loaded local ImageNet weights: /home/ma-user/work/improve_v2/pretrained/resnet50-11ad3fa6.pth
+{'fold': 3, 'epoch': 1, 'train_loss': 1.4144, 'train_top1': 50.19, 'val_top1': 77.09, 'seconds': 12.6}
+  fold 3 new best val 77.09
+{'fold': 3, 'epoch': 2, 'train_loss': 0.9443, 'train_top1': 70.9, 'val_top1': 74.67, 'seconds': 12.3}
+{'fold': 3, 'epoch': 3, 'train_loss': 0.9124, 'train_top1': 71.77, 'val_top1': 82.82, 'seconds': 11.9}
+  fold 3 new best val 82.82
+{'fold': 3, 'epoch': 4, 'train_loss': 0.8247, 'train_top1': 74.52, 'val_top1': 85.68, 'seconds': 11.7}
+  fold 3 new best val 85.68
+{'fold': 3, 'epoch': 5, 'train_loss': 0.7344, 'train_top1': 79.02, 'val_top1': 88.33, 'seconds': 11.7}
+  fold 3 new best val 88.33
+{'fold': 3, 'epoch': 6, 'train_loss': 0.6541, 'train_top1': 83.14, 'val_top1': 86.56, 'seconds': 11.7}
+{'fold': 3, 'epoch': 7, 'train_loss': 0.6231, 'train_top1': 85.01, 'val_top1': 87.44, 'seconds': 12.2}
+{'fold': 3, 'epoch': 8, 'train_loss': 0.6129, 'train_top1': 85.12, 'val_top1': 86.78, 'seconds': 12.3}
+{'fold': 3, 'epoch': 9, 'train_loss': 0.587, 'train_top1': 86.55, 'val_top1': 86.34, 'seconds': 11.9}
+{'fold': 3, 'epoch': 10, 'train_loss': 0.5604, 'train_top1': 86.71, 'val_top1': 90.97, 'seconds': 11.8}
+  fold 3 new best val 90.97
+{'fold': 3, 'epoch': 11, 'train_loss': 0.5214, 'train_top1': 88.63, 'val_top1': 91.19, 'seconds': 11.7}
+  fold 3 new best val 91.19
+{'fold': 3, 'epoch': 12, 'train_loss': 0.4793, 'train_top1': 91.16, 'val_top1': 91.63, 'seconds': 11.7}
+  fold 3 new best val 91.63
+{'fold': 3, 'epoch': 13, 'train_loss': 0.4942, 'train_top1': 90.33, 'val_top1': 91.63, 'seconds': 11.8}
+{'fold': 3, 'epoch': 14, 'train_loss': 0.4754, 'train_top1': 91.32, 'val_top1': 91.41, 'seconds': 11.8}
+{'fold': 3, 'epoch': 15, 'train_loss': 0.4484, 'train_top1': 92.31, 'val_top1': 92.51, 'seconds': 12.2}
+  fold 3 new best val 92.51
+{'fold': 3, 'epoch': 16, 'train_loss': 0.44, 'train_top1': 92.42, 'val_top1': 93.39, 'seconds': 11.8}
+  fold 3 new best val 93.39
+{'fold': 3, 'epoch': 17, 'train_loss': 0.4095, 'train_top1': 92.92, 'val_top1': 92.73, 'seconds': 11.8}
+{'fold': 3, 'epoch': 18, 'train_loss': 0.3936, 'train_top1': 93.96, 'val_top1': 94.05, 'seconds': 11.8}
+  fold 3 new best val 94.05
+{'fold': 3, 'epoch': 19, 'train_loss': 0.3794, 'train_top1': 94.51, 'val_top1': 93.83, 'seconds': 11.7}
+{'fold': 3, 'epoch': 20, 'train_loss': 0.3652, 'train_top1': 95.44, 'val_top1': 94.05, 'seconds': 11.7}
+{'fold': 3, 'epoch': 21, 'train_loss': 0.3604, 'train_top1': 96.16, 'val_top1': 94.71, 'seconds': 11.7}
+  fold 3 new best val 94.71
+{'fold': 3, 'epoch': 22, 'train_loss': 0.3529, 'train_top1': 96.05, 'val_top1': 94.71, 'seconds': 12.1}
+{'fold': 3, 'epoch': 23, 'train_loss': 0.3503, 'train_top1': 96.1, 'val_top1': 94.27, 'seconds': 11.8}
+{'fold': 3, 'epoch': 24, 'train_loss': 0.3433, 'train_top1': 96.81, 'val_top1': 94.71, 'seconds': 11.9}
+{'fold': 3, 'epoch': 25, 'train_loss': 0.341, 'train_top1': 96.43, 'val_top1': 94.93, 'seconds': 11.8}
+  fold 3 new best val 94.93
+{'fold': 3, 'epoch': 26, 'train_loss': 0.3297, 'train_top1': 97.03, 'val_top1': 94.93, 'seconds': 11.7}
+{'fold': 3, 'epoch': 27, 'train_loss': 0.3271, 'train_top1': 97.14, 'val_top1': 94.71, 'seconds': 12.0}
+{'fold': 3, 'epoch': 28, 'train_loss': 0.3269, 'train_top1': 97.2, 'val_top1': 95.15, 'seconds': 11.9}
+  fold 3 new best val 95.15
+FOLD_DONE 3 best_epoch 28 best_val 95.15 val_tta 94.71
+FOLD 4 train=1823 val=452
+loaded local ImageNet weights: /home/ma-user/work/improve_v2/pretrained/resnet50-11ad3fa6.pth
+{'fold': 4, 'epoch': 1, 'train_loss': 1.3927, 'train_top1': 52.66, 'val_top1': 76.11, 'seconds': 11.9}
+  fold 4 new best val 76.11
+{'fold': 4, 'epoch': 2, 'train_loss': 0.9697, 'train_top1': 70.27, 'val_top1': 82.52, 'seconds': 12.0}
+  fold 4 new best val 82.52
+{'fold': 4, 'epoch': 3, 'train_loss': 0.9054, 'train_top1': 73.4, 'val_top1': 84.73, 'seconds': 11.8}
+  fold 4 new best val 84.73
+{'fold': 4, 'epoch': 4, 'train_loss': 0.823, 'train_top1': 75.59, 'val_top1': 84.96, 'seconds': 12.3}
+  fold 4 new best val 84.96
+{'fold': 4, 'epoch': 5, 'train_loss': 0.7428, 'train_top1': 79.05, 'val_top1': 86.28, 'seconds': 11.9}
+  fold 4 new best val 86.28
+{'fold': 4, 'epoch': 6, 'train_loss': 0.6769, 'train_top1': 81.9, 'val_top1': 86.95, 'seconds': 12.4}
+  fold 4 new best val 86.95
+{'fold': 4, 'epoch': 7, 'train_loss': 0.6384, 'train_top1': 83.38, 'val_top1': 88.94, 'seconds': 12.3}
+  fold 4 new best val 88.94
+{'fold': 4, 'epoch': 8, 'train_loss': 0.5884, 'train_top1': 87.16, 'val_top1': 92.04, 'seconds': 11.9}
+  fold 4 new best val 92.04
+{'fold': 4, 'epoch': 9, 'train_loss': 0.6056, 'train_top1': 85.57, 'val_top1': 90.93, 'seconds': 12.0}
+{'fold': 4, 'epoch': 10, 'train_loss': 0.5675, 'train_top1': 86.62, 'val_top1': 93.36, 'seconds': 12.0}
+  fold 4 new best val 93.36
+{'fold': 4, 'epoch': 11, 'train_loss': 0.5491, 'train_top1': 88.21, 'val_top1': 92.48, 'seconds': 11.8}
+{'fold': 4, 'epoch': 12, 'train_loss': 0.502, 'train_top1': 89.74, 'val_top1': 91.59, 'seconds': 11.8}
+{'fold': 4, 'epoch': 13, 'train_loss': 0.4931, 'train_top1': 90.02, 'val_top1': 90.49, 'seconds': 11.8}
+{'fold': 4, 'epoch': 14, 'train_loss': 0.4813, 'train_top1': 90.62, 'val_top1': 92.48, 'seconds': 11.9}
+{'fold': 4, 'epoch': 15, 'train_loss': 0.4609, 'train_top1': 90.29, 'val_top1': 94.47, 'seconds': 11.8}
+  fold 4 new best val 94.47
+{'fold': 4, 'epoch': 16, 'train_loss': 0.4357, 'train_top1': 92.87, 'val_top1': 93.14, 'seconds': 11.8}
+{'fold': 4, 'epoch': 17, 'train_loss': 0.4115, 'train_top1': 93.25, 'val_top1': 93.36, 'seconds': 11.8}
+{'fold': 4, 'epoch': 18, 'train_loss': 0.403, 'train_top1': 93.97, 'val_top1': 93.81, 'seconds': 11.8}
+{'fold': 4, 'epoch': 19, 'train_loss': 0.3808, 'train_top1': 94.4, 'val_top1': 95.13, 'seconds': 11.9}
+  fold 4 new best val 95.13
+{'fold': 4, 'epoch': 20, 'train_loss': 0.4047, 'train_top1': 93.69, 'val_top1': 94.25, 'seconds': 11.9}
+{'fold': 4, 'epoch': 21, 'train_loss': 0.3753, 'train_top1': 94.84, 'val_top1': 94.69, 'seconds': 11.8}
+{'fold': 4, 'epoch': 22, 'train_loss': 0.3591, 'train_top1': 95.72, 'val_top1': 95.58, 'seconds': 12.0}
+  fold 4 new best val 95.58
+{'fold': 4, 'epoch': 23, 'train_loss': 0.336, 'train_top1': 96.54, 'val_top1': 96.02, 'seconds': 11.9}
+  fold 4 new best val 96.02
+{'fold': 4, 'epoch': 24, 'train_loss': 0.3481, 'train_top1': 96.05, 'val_top1': 95.8, 'seconds': 11.9}
+{'fold': 4, 'epoch': 25, 'train_loss': 0.3354, 'train_top1': 96.49, 'val_top1': 95.58, 'seconds': 12.0}
+{'fold': 4, 'epoch': 26, 'train_loss': 0.3459, 'train_top1': 96.38, 'val_top1': 96.02, 'seconds': 11.8}
+{'fold': 4, 'epoch': 27, 'train_loss': 0.3386, 'train_top1': 96.54, 'val_top1': 96.02, 'seconds': 12.0}
+{'fold': 4, 'epoch': 28, 'train_loss': 0.3308, 'train_top1': 96.87, 'val_top1': 95.8, 'seconds': 11.8}
+FOLD_DONE 4 best_epoch 23 best_val 96.02 val_tta 95.35
+OOF 95.6 top5 99.91 plastic 94.47
+TEST_ENSEMBLE 83.73 top5 96.43
+TEST_PER_CLASS {'cardboard': {'precision': 97.5, 'recall': 97.5, 'support': 40}, 'glass': {'precision': 100.0, 'recall': 94.0, 'support': 50}, 'metal': {'precision': 86.96, 'recall': 97.56, 'support': 41}, 'paper': {'precision': 88.14, 'recall': 88.14, 'support': 59}, 'plastic': {'precision': 88.46, 'recall': 47.92, 'support': 48}, 'trash': {'precision': 29.41, 'recall': 71.43, 'support': 14}}
+=== Q7 KFOLD scale+degrade+cutmix Sat Dec 12 08:23:36 PM CST 2026
+/home/ma-user/anaconda3/envs/PyTorch-2.7.1/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-8.5.2 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/anaconda3/envs/PyTorch-2.7.1/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-8.5.2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/anaconda3/envs/PyTorch-2.7.1/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-8.5.2 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/ma-user/anaconda3/envs/PyTorch-2.7.1/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /usr/local/Ascend/cann-8.5.2/aarch64-linux/ascend_toolkit_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+device npu:0 args {'output_dir': 'runs/q7_kfold_scale_cutmix', 'ckpt_root': '/home/ma-user/hw2_runs/q7_kfold_scale_cutmix', 'epochs': 28, 'batch_size': 32, 'lr': 0.0003, 'weight_decay': 0.05, 'label_smoothing': 0.05, 'img_size': 224, 'seed': 42, 'folds': 5, 'workers': 4, 'scale_lo': 0.3, 'cutmix': 1.0, 'cutmix_prob': 0.5}
+FOLD 0 train=1818 val=457
+loaded local ImageNet weights: /home/ma-user/work/improve_v2/pretrained/resnet50-11ad3fa6.pth
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/classifier/transdata/transdata_classifier.py:222: SyntaxWarning: invalid escape sequence '\B'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:143: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/tbe/dsl/unify_schedule/vector/transdata/common/graph/transdata_graph_info.py:170: SyntaxWarning: invalid escape sequence '\c'
+  """
+/usr/local/Ascend/cann-8.5.2/opp/built-in/op_impl/ai_core/tbe/impl/ops_legacy/dynamic/gelu_grad_v2.py:96: SyntaxWarning: invalid escape sequence '\h'
+  """
+/usr/local/Ascend/cann-8.5.2/opp/built-in/op_impl/ai_core/tbe/impl/ops_legacy/dynamic/gelu_grad_v2.py:156: SyntaxWarning: invalid escape sequence '\h'
+  """
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+/usr/local/Ascend/cann-8.5.2/python/site-packages/asc_op_compile_base/asc_op_compiler/ascendc_compile_gen_code.py:161: SyntaxWarning: invalid escape sequence '\w'
+  match = re.search(f'{option}=(\w+)', ' '.join(compile_options))
+{'fold': 0, 'epoch': 1, 'train_loss': 1.4772, 'train_top1': 48.79, 'val_top1': 71.99, 'seconds': 38.7}
+  fold 0 new best val 71.99
+{'fold': 0, 'epoch': 2, 'train_loss': 1.1708, 'train_top1': 60.4, 'val_top1': 76.15, 'seconds': 11.4}
+  fold 0 new best val 76.15
+{'fold': 0, 'epoch': 3, 'train_loss': 1.106, 'train_top1': 63.86, 'val_top1': 80.53, 'seconds': 11.4}
+  fold 0 new best val 80.53
+{'fold': 0, 'epoch': 4, 'train_loss': 1.0466, 'train_top1': 67.66, 'val_top1': 88.18, 'seconds': 11.4}
+  fold 0 new best val 88.18
+{'fold': 0, 'epoch': 5, 'train_loss': 0.9674, 'train_top1': 69.69, 'val_top1': 84.25, 'seconds': 11.5}
+{'fold': 0, 'epoch': 6, 'train_loss': 0.9273, 'train_top1': 72.55, 'val_top1': 85.78, 'seconds': 11.9}
+{'fold': 0, 'epoch': 7, 'train_loss': 0.9203, 'train_top1': 71.4, 'val_top1': 86.65, 'seconds': 11.7}
+{'fold': 0, 'epoch': 8, 'train_loss': 0.8381, 'train_top1': 78.49, 'val_top1': 87.09, 'seconds': 12.1}
+{'fold': 0, 'epoch': 9, 'train_loss': 0.9153, 'train_top1': 72.11, 'val_top1': 91.9, 'seconds': 11.7}
+  fold 0 new best val 91.90
+{'fold': 0, 'epoch': 10, 'train_loss': 0.7829, 'train_top1': 79.81, 'val_top1': 91.47, 'seconds': 11.4}
+{'fold': 0, 'epoch': 11, 'train_loss': 0.8317, 'train_top1': 78.16, 'val_top1': 93.44, 'seconds': 11.5}
+  fold 0 new best val 93.44
+{'fold': 0, 'epoch': 12, 'train_loss': 0.8243, 'train_top1': 76.29, 'val_top1': 90.59, 'seconds': 11.6}
+{'fold': 0, 'epoch': 13, 'train_loss': 0.7293, 'train_top1': 81.35, 'val_top1': 93.44, 'seconds': 11.4}
+{'fold': 0, 'epoch': 14, 'train_loss': 0.7068, 'train_top1': 81.35, 'val_top1': 92.34, 'seconds': 11.4}
+{'fold': 0, 'epoch': 15, 'train_loss': 0.6824, 'train_top1': 80.86, 'val_top1': 94.09, 'seconds': 11.5}
+  fold 0 new best val 94.09
+{'fold': 0, 'epoch': 16, 'train_loss': 0.7191, 'train_top1': 81.52, 'val_top1': 95.62, 'seconds': 12.0}
+  fold 0 new best val 95.62
+{'fold': 0, 'epoch': 17, 'train_loss': 0.6036, 'train_top1': 85.86, 'val_top1': 92.56, 'seconds': 12.1}
+{'fold': 0, 'epoch': 18, 'train_loss': 0.7266, 'train_top1': 82.51, 'val_top1': 94.09, 'seconds': 11.6}
+{'fold': 0, 'epoch': 19, 'train_loss': 0.6516, 'train_top1': 82.89, 'val_top1': 94.53, 'seconds': 11.5}
+{'fold': 0, 'epoch': 20, 'train_loss': 0.6407, 'train_top1': 82.95, 'val_top1': 94.75, 'seconds': 11.5}
+{'fold': 0, 'epoch': 21, 'train_loss': 0.6829, 'train_top1': 83.44, 'val_top1': 95.19, 'seconds': 11.6}
+{'fold': 0, 'epoch': 22, 'train_loss': 0.6041, 'train_top1': 83.88, 'val_top1': 95.19, 'seconds': 11.6}
+{'fold': 0, 'epoch': 23, 'train_loss': 0.6438, 'train_top1': 82.95, 'val_top1': 94.97, 'seconds': 11.6}
+{'fold': 0, 'epoch': 24, 'train_loss': 0.6133, 'train_top1': 87.13, 'val_top1': 95.19, 'seconds': 11.6}
+{'fold': 0, 'epoch': 25, 'train_loss': 0.64, 'train_top1': 84.43, 'val_top1': 94.75, 'seconds': 11.6}
+{'fold': 0, 'epoch': 26, 'train_loss': 0.5695, 'train_top1': 88.5, 'val_top1': 94.53, 'seconds': 11.7}
+{'fold': 0, 'epoch': 27, 'train_loss': 0.6098, 'train_top1': 84.76, 'val_top1': 95.62, 'seconds': 11.7}
+{'fold': 0, 'epoch': 28, 'train_loss': 0.5336, 'train_top1': 90.15, 'val_top1': 95.4, 'seconds': 11.7}
+Warning: The current version of the file storing weights is old, and it is relanded due to internal bug of torch and compatibility issue. We will deprecate the loading support for this type of file in the future, please use newer torch to re-store the weight file.
+FOLD_DONE 0 best_epoch 16 best_val 95.62 val_tta 95.4
+FOLD 1 train=1819 val=456
+loaded local ImageNet weights: /home/ma-user/work/improve_v2/pretrained/resnet50-11ad3fa6.pth
+{'fold': 1, 'epoch': 1, 'train_loss': 1.514, 'train_top1': 43.87, 'val_top1': 75.0, 'seconds': 11.7}
+  fold 1 new best val 75.00
+{'fold': 1, 'epoch': 2, 'train_loss': 1.1474, 'train_top1': 61.85, 'val_top1': 83.33, 'seconds': 11.6}
+  fold 1 new best val 83.33
+{'fold': 1, 'epoch': 3, 'train_loss': 1.1517, 'train_top1': 61.68, 'val_top1': 83.33, 'seconds': 11.7}
+{'fold': 1, 'epoch': 4, 'train_loss': 1.0432, 'train_top1': 64.54, 'val_top1': 87.06, 'seconds': 11.6}
+  fold 1 new best val 87.06
+{'fold': 1, 'epoch': 5, 'train_loss': 0.9635, 'train_top1': 71.91, 'val_top1': 87.5, 'seconds': 11.6}
+  fold 1 new best val 87.50
+{'fold': 1, 'epoch': 6, 'train_loss': 1.0085, 'train_top1': 70.42, 'val_top1': 86.62, 'seconds': 11.6}
+{'fold': 1, 'epoch': 7, 'train_loss': 0.9231, 'train_top1': 73.01, 'val_top1': 89.91, 'seconds': 11.6}
+  fold 1 new best val 89.91
+{'fold': 1, 'epoch': 8, 'train_loss': 0.8935, 'train_top1': 74.44, 'val_top1': 89.69, 'seconds': 11.6}
+{'fold': 1, 'epoch': 9, 'train_loss': 0.8788, 'train_top1': 74.49, 'val_top1': 91.01, 'seconds': 11.7}
+  fold 1 new best val 91.01
+{'fold': 1, 'epoch': 10, 'train_loss': 0.8394, 'train_top1': 74.99, 'val_top1': 90.79, 'seconds': 12.1}
+{'fold': 1, 'epoch': 11, 'train_loss': 0.8926, 'train_top1': 70.59, 'val_top1': 91.01, 'seconds': 12.2}
+{'fold': 1, 'epoch': 12, 'train_loss': 0.772, 'train_top1': 78.56, 'val_top1': 92.76, 'seconds': 12.4}
+  fold 1 new best val 92.76
+{'fold': 1, 'epoch': 13, 'train_loss': 0.7521, 'train_top1': 81.53, 'val_top1': 92.76, 'seconds': 12.2}
+{'fold': 1, 'epoch': 14, 'train_loss': 0.7228, 'train_top1': 83.45, 'val_top1': 91.45, 'seconds': 11.8}
+{'fold': 1, 'epoch': 15, 'train_loss': 0.7871, 'train_top1': 79.55, 'val_top1': 94.08, 'seconds': 11.8}
+  fold 1 new best val 94.08
+{'fold': 1, 'epoch': 16, 'train_loss': 0.7083, 'train_top1': 81.31, 'val_top1': 92.76, 'seconds': 11.6}
+{'fold': 1, 'epoch': 17, 'train_loss': 0.6936, 'train_top1': 82.02, 'val_top1': 93.42, 'seconds': 11.6}
+{'fold': 1, 'epoch': 18, 'train_loss': 0.7059, 'train_top1': 81.09, 'val_top1': 94.74, 'seconds': 12.1}
+  fold 1 new best val 94.74
+{'fold': 1, 'epoch': 19, 'train_loss': 0.6768, 'train_top1': 84.28, 'val_top1': 94.96, 'seconds': 11.8}
+  fold 1 new best val 94.96
+{'fold': 1, 'epoch': 20, 'train_loss': 0.6497, 'train_top1': 85.21, 'val_top1': 94.96, 'seconds': 11.6}
+{'fold': 1, 'epoch': 21, 'train_loss': 0.6451, 'train_top1': 82.68, 'val_top1': 95.61, 'seconds': 11.6}
+  fold 1 new best val 95.61
+{'fold': 1, 'epoch': 22, 'train_loss': 0.6521, 'train_top1': 83.56, 'val_top1': 95.18, 'seconds': 11.6}
+{'fold': 1, 'epoch': 23, 'train_loss': 0.6012, 'train_top1': 88.13, 'val_top1': 94.96, 'seconds': 11.7}
+{'fold': 1, 'epoch': 24, 'train_loss': 0.5799, 'train_top1': 88.62, 'val_top1': 95.18, 'seconds': 11.6}
+{'fold': 1, 'epoch': 25, 'train_loss': 0.6581, 'train_top1': 84.06, 'val_top1': 94.96, 'seconds': 11.7}
+{'fold': 1, 'epoch': 26, 'train_loss': 0.6255, 'train_top1': 86.53, 'val_top1': 94.96, 'seconds': 11.8}
+{'fold': 1, 'epoch': 27, 'train_loss': 0.593, 'train_top1': 88.24, 'val_top1': 95.61, 'seconds': 12.1}
+{'fold': 1, 'epoch': 28, 'train_loss': 0.6282, 'train_top1': 85.1, 'val_top1': 95.39, 'seconds': 11.7}
+FOLD_DONE 1 best_epoch 21 best_val 95.61 val_tta 96.27
+FOLD 2 train=1819 val=456
+loaded local ImageNet weights: /home/ma-user/work/improve_v2/pretrained/resnet50-11ad3fa6.pth
+{'fold': 2, 'epoch': 1, 'train_loss': 1.4895, 'train_top1': 44.75, 'val_top1': 75.88, 'seconds': 11.7}
+  fold 2 new best val 75.88
+{'fold': 2, 'epoch': 2, 'train_loss': 1.1687, 'train_top1': 59.87, 'val_top1': 79.39, 'seconds': 11.7}
+  fold 2 new best val 79.39
+{'fold': 2, 'epoch': 3, 'train_loss': 1.0853, 'train_top1': 67.51, 'val_top1': 79.82, 'seconds': 11.7}
+  fold 2 new best val 79.82
+{'fold': 2, 'epoch': 4, 'train_loss': 1.0944, 'train_top1': 63.17, 'val_top1': 83.11, 'seconds': 11.7}
+  fold 2 new best val 83.11
+{'fold': 2, 'epoch': 5, 'train_loss': 0.9902, 'train_top1': 66.96, 'val_top1': 80.92, 'seconds': 11.6}
+{'fold': 2, 'epoch': 6, 'train_loss': 0.9546, 'train_top1': 70.97, 'val_top1': 85.75, 'seconds': 11.7}
+  fold 2 new best val 85.75
+{'fold': 2, 'epoch': 7, 'train_loss': 0.9123, 'train_top1': 74.77, 'val_top1': 90.13, 'seconds': 11.6}
+  fold 2 new best val 90.13
+{'fold': 2, 'epoch': 8, 'train_loss': 0.9087, 'train_top1': 69.05, 'val_top1': 89.04, 'seconds': 11.7}
+{'fold': 2, 'epoch': 9, 'train_loss': 0.8229, 'train_top1': 77.24, 'val_top1': 89.04, 'seconds': 11.6}
+{'fold': 2, 'epoch': 10, 'train_loss': 0.79, 'train_top1': 79.77, 'val_top1': 89.04, 'seconds': 11.6}
+{'fold': 2, 'epoch': 11, 'train_loss': 0.8274, 'train_top1': 75.15, 'val_top1': 92.54, 'seconds': 11.7}
+  fold 2 new best val 92.54
+{'fold': 2, 'epoch': 12, 'train_loss': 0.7834, 'train_top1': 77.24, 'val_top1': 90.57, 'seconds': 11.6}
+{'fold': 2, 'epoch': 13, 'train_loss': 0.804, 'train_top1': 76.31, 'val_top1': 94.3, 'seconds': 11.7}
+  fold 2 new best val 94.30
+{'fold': 2, 'epoch': 14, 'train_loss': 0.7204, 'train_top1': 84.11, 'val_top1': 92.11, 'seconds': 11.7}
+{'fold': 2, 'epoch': 15, 'train_loss': 0.7348, 'train_top1': 78.12, 'val_top1': 93.42, 'seconds': 11.8}
+{'fold': 2, 'epoch': 16, 'train_loss': 0.728, 'train_top1': 82.02, 'val_top1': 93.86, 'seconds': 11.8}
+{'fold': 2, 'epoch': 17, 'train_loss': 0.6923, 'train_top1': 82.9, 'val_top1': 94.52, 'seconds': 11.6}
+  fold 2 new best val 94.52
+{'fold': 2, 'epoch': 18, 'train_loss': 0.7875, 'train_top1': 79.88, 'val_top1': 95.39, 'seconds': 11.7}
+  fold 2 new best val 95.39
+{'fold': 2, 'epoch': 19, 'train_loss': 0.6203, 'train_top1': 86.81, 'val_top1': 94.52, 'seconds': 11.7}
+{'fold': 2, 'epoch': 20, 'train_loss': 0.6893, 'train_top1': 83.67, 'val_top1': 94.74, 'seconds': 11.7}
+{'fold': 2, 'epoch': 21, 'train_loss': 0.5768, 'train_top1': 86.59, 'val_top1': 94.08, 'seconds': 11.6}
+{'fold': 2, 'epoch': 22, 'train_loss': 0.6275, 'train_top1': 87.63, 'val_top1': 94.08, 'seconds': 11.7}
+{'fold': 2, 'epoch': 23, 'train_loss': 0.6428, 'train_top1': 83.56, 'val_top1': 94.08, 'seconds': 11.7}
+{'fold': 2, 'epoch': 24, 'train_loss': 0.6648, 'train_top1': 81.58, 'val_top1': 95.61, 'seconds': 12.0}
+  fold 2 new best val 95.61
+{'fold': 2, 'epoch': 25, 'train_loss': 0.6012, 'train_top1': 83.95, 'val_top1': 95.18, 'seconds': 11.7}
+{'fold': 2, 'epoch': 26, 'train_loss': 0.6468, 'train_top1': 83.4, 'val_top1': 94.52, 'seconds': 11.7}
+{'fold': 2, 'epoch': 27, 'train_loss': 0.6422, 'train_top1': 86.15, 'val_top1': 94.74, 'seconds': 11.7}
+{'fold': 2, 'epoch': 28, 'train_loss': 0.6458, 'train_top1': 78.83, 'val_top1': 95.18, 'seconds': 11.7}
+FOLD_DONE 2 best_epoch 24 best_val 95.61 val_tta 95.39
+FOLD 3 train=1821 val=454
+loaded local ImageNet weights: /home/ma-user/work/improve_v2/pretrained/resnet50-11ad3fa6.pth
+{'fold': 3, 'epoch': 1, 'train_loss': 1.539, 'train_top1': 41.52, 'val_top1': 75.11, 'seconds': 11.9}
+  fold 3 new best val 75.11
+{'fold': 3, 'epoch': 2, 'train_loss': 1.1838, 'train_top1': 59.91, 'val_top1': 80.62, 'seconds': 11.9}
+  fold 3 new best val 80.62
+{'fold': 3, 'epoch': 3, 'train_loss': 1.0375, 'train_top1': 66.39, 'val_top1': 81.28, 'seconds': 11.7}
+  fold 3 new best val 81.28
+{'fold': 3, 'epoch': 4, 'train_loss': 1.0582, 'train_top1': 64.96, 'val_top1': 85.46, 'seconds': 11.8}
+  fold 3 new best val 85.46
+{'fold': 3, 'epoch': 5, 'train_loss': 0.9545, 'train_top1': 71.33, 'val_top1': 83.04, 'seconds': 12.4}
+{'fold': 3, 'epoch': 6, 'train_loss': 0.9441, 'train_top1': 69.8, 'val_top1': 88.55, 'seconds': 11.7}
+  fold 3 new best val 88.55
+{'fold': 3, 'epoch': 7, 'train_loss': 0.8791, 'train_top1': 73.26, 'val_top1': 85.02, 'seconds': 11.7}
+{'fold': 3, 'epoch': 8, 'train_loss': 0.9053, 'train_top1': 73.04, 'val_top1': 90.31, 'seconds': 11.7}
+  fold 3 new best val 90.31
+{'fold': 3, 'epoch': 9, 'train_loss': 0.7378, 'train_top1': 81.0, 'val_top1': 89.87, 'seconds': 11.7}
+{'fold': 3, 'epoch': 10, 'train_loss': 0.7953, 'train_top1': 77.98, 'val_top1': 90.09, 'seconds': 12.0}
+{'fold': 3, 'epoch': 11, 'train_loss': 0.8556, 'train_top1': 72.98, 'val_top1': 89.87, 'seconds': 12.0}
+{'fold': 3, 'epoch': 12, 'train_loss': 0.7809, 'train_top1': 77.92, 'val_top1': 92.29, 'seconds': 11.9}
+  fold 3 new best val 92.29
+{'fold': 3, 'epoch': 13, 'train_loss': 0.7909, 'train_top1': 78.58, 'val_top1': 90.31, 'seconds': 11.8}
+{'fold': 3, 'epoch': 14, 'train_loss': 0.704, 'train_top1': 82.87, 'val_top1': 90.75, 'seconds': 11.7}
+{'fold': 3, 'epoch': 15, 'train_loss': 0.7218, 'train_top1': 81.82, 'val_top1': 91.85, 'seconds': 11.8}
+{'fold': 3, 'epoch': 16, 'train_loss': 0.7762, 'train_top1': 78.09, 'val_top1': 92.51, 'seconds': 11.7}
+  fold 3 new best val 92.51
+{'fold': 3, 'epoch': 17, 'train_loss': 0.6708, 'train_top1': 85.56, 'val_top1': 91.63, 'seconds': 11.9}
+{'fold': 3, 'epoch': 18, 'train_loss': 0.674, 'train_top1': 83.75, 'val_top1': 94.05, 'seconds': 11.7}
+  fold 3 new best val 94.05
+{'fold': 3, 'epoch': 19, 'train_loss': 0.689, 'train_top1': 82.1, 'val_top1': 93.61, 'seconds': 11.8}
+{'fold': 3, 'epoch': 20, 'train_loss': 0.6681, 'train_top1': 83.42, 'val_top1': 93.39, 'seconds': 11.9}
+{'fold': 3, 'epoch': 21, 'train_loss': 0.7379, 'train_top1': 81.33, 'val_top1': 92.51, 'seconds': 11.8}
+{'fold': 3, 'epoch': 22, 'train_loss': 0.6399, 'train_top1': 85.94, 'val_top1': 93.83, 'seconds': 11.8}
+{'fold': 3, 'epoch': 23, 'train_loss': 0.6297, 'train_top1': 86.93, 'val_top1': 93.39, 'seconds': 12.2}
+{'fold': 3, 'epoch': 24, 'train_loss': 0.5688, 'train_top1': 87.59, 'val_top1': 93.61, 'seconds': 12.2}
+{'fold': 3, 'epoch': 25, 'train_loss': 0.5994, 'train_top1': 86.88, 'val_top1': 94.05, 'seconds': 12.3}
+{'fold': 3, 'epoch': 26, 'train_loss': 0.565, 'train_top1': 88.69, 'val_top1': 94.49, 'seconds': 12.4}
+  fold 3 new best val 94.49
+{'fold': 3, 'epoch': 27, 'train_loss': 0.5492, 'train_top1': 88.96, 'val_top1': 94.05, 'seconds': 11.8}
+{'fold': 3, 'epoch': 28, 'train_loss': 0.6446, 'train_top1': 79.79, 'val_top1': 94.27, 'seconds': 11.8}
+FOLD_DONE 3 best_epoch 26 best_val 94.49 val_tta 94.93
+FOLD 4 train=1823 val=452
+loaded local ImageNet weights: /home/ma-user/work/improve_v2/pretrained/resnet50-11ad3fa6.pth
+{'fold': 4, 'epoch': 1, 'train_loss': 1.5111, 'train_top1': 44.6, 'val_top1': 73.01, 'seconds': 11.8}
+  fold 4 new best val 73.01
+{'fold': 4, 'epoch': 2, 'train_loss': 1.1709, 'train_top1': 62.48, 'val_top1': 80.31, 'seconds': 11.9}
+  fold 4 new best val 80.31
+{'fold': 4, 'epoch': 3, 'train_loss': 1.1337, 'train_top1': 63.36, 'val_top1': 83.41, 'seconds': 11.8}
+  fold 4 new best val 83.41
+{'fold': 4, 'epoch': 4, 'train_loss': 1.0621, 'train_top1': 67.91, 'val_top1': 87.17, 'seconds': 12.3}
+  fold 4 new best val 87.17
+{'fold': 4, 'epoch': 5, 'train_loss': 0.9851, 'train_top1': 66.81, 'val_top1': 82.96, 'seconds': 12.1}
+{'fold': 4, 'epoch': 6, 'train_loss': 0.926, 'train_top1': 71.26, 'val_top1': 88.5, 'seconds': 11.9}
+  fold 4 new best val 88.50
+{'fold': 4, 'epoch': 7, 'train_loss': 0.9029, 'train_top1': 75.37, 'val_top1': 81.86, 'seconds': 11.8}
+{'fold': 4, 'epoch': 8, 'train_loss': 0.8023, 'train_top1': 76.47, 'val_top1': 90.71, 'seconds': 11.8}
+  fold 4 new best val 90.71
+{'fold': 4, 'epoch': 9, 'train_loss': 0.8531, 'train_top1': 73.51, 'val_top1': 88.94, 'seconds': 12.1}
+{'fold': 4, 'epoch': 10, 'train_loss': 0.9016, 'train_top1': 71.31, 'val_top1': 91.81, 'seconds': 12.0}
+  fold 4 new best val 91.81
+{'fold': 4, 'epoch': 11, 'train_loss': 0.8317, 'train_top1': 75.97, 'val_top1': 91.59, 'seconds': 12.0}
+{'fold': 4, 'epoch': 12, 'train_loss': 0.7529, 'train_top1': 77.45, 'val_top1': 92.04, 'seconds': 12.0}
+  fold 4 new best val 92.04
+{'fold': 4, 'epoch': 13, 'train_loss': 0.7537, 'train_top1': 80.03, 'val_top1': 91.37, 'seconds': 12.1}
+{'fold': 4, 'epoch': 14, 'train_loss': 0.8034, 'train_top1': 77.02, 'val_top1': 94.25, 'seconds': 12.3}
+  fold 4 new best val 94.25
+{'fold': 4, 'epoch': 15, 'train_loss': 0.7165, 'train_top1': 81.29, 'val_top1': 93.81, 'seconds': 11.9}
+{'fold': 4, 'epoch': 16, 'train_loss': 0.7329, 'train_top1': 82.72, 'val_top1': 93.36, 'seconds': 11.9}
+{'fold': 4, 'epoch': 17, 'train_loss': 0.7028, 'train_top1': 83.05, 'val_top1': 93.58, 'seconds': 11.9}
+{'fold': 4, 'epoch': 18, 'train_loss': 0.6808, 'train_top1': 84.2, 'val_top1': 94.25, 'seconds': 11.8}
+{'fold': 4, 'epoch': 19, 'train_loss': 0.6599, 'train_top1': 84.04, 'val_top1': 94.91, 'seconds': 11.9}
+  fold 4 new best val 94.91
+{'fold': 4, 'epoch': 20, 'train_loss': 0.6491, 'train_top1': 85.57, 'val_top1': 94.03, 'seconds': 11.8}
+{'fold': 4, 'epoch': 21, 'train_loss': 0.6418, 'train_top1': 86.73, 'val_top1': 95.13, 'seconds': 11.8}
+  fold 4 new best val 95.13
+{'fold': 4, 'epoch': 22, 'train_loss': 0.6553, 'train_top1': 86.34, 'val_top1': 95.8, 'seconds': 11.8}
+  fold 4 new best val 95.80
+{'fold': 4, 'epoch': 23, 'train_loss': 0.6637, 'train_top1': 83.87, 'val_top1': 95.35, 'seconds': 11.9}
+{'fold': 4, 'epoch': 24, 'train_loss': 0.6547, 'train_top1': 83.65, 'val_top1': 95.35, 'seconds': 11.8}
+{'fold': 4, 'epoch': 25, 'train_loss': 0.6296, 'train_top1': 85.19, 'val_top1': 95.8, 'seconds': 11.8}
+{'fold': 4, 'epoch': 26, 'train_loss': 0.6726, 'train_top1': 81.73, 'val_top1': 96.24, 'seconds': 11.8}
+  fold 4 new best val 96.24
+{'fold': 4, 'epoch': 27, 'train_loss': 0.5632, 'train_top1': 90.13, 'val_top1': 96.24, 'seconds': 11.8}
+{'fold': 4, 'epoch': 28, 'train_loss': 0.6424, 'train_top1': 84.86, 'val_top1': 96.02, 'seconds': 11.8}
+FOLD_DONE 4 best_epoch 26 best_val 96.24 val_tta 95.58
+OOF 95.52 top5 100.0 plastic 94.7
+TEST_ENSEMBLE 84.13 top5 96.03
+TEST_PER_CLASS {'cardboard': {'precision': 97.5, 'recall': 97.5, 'support': 40}, 'glass': {'precision': 97.87, 'recall': 92.0, 'support': 50}, 'metal': {'precision': 85.42, 'recall': 100.0, 'support': 41}, 'paper': {'precision': 91.23, 'recall': 88.14, 'support': 59}, 'plastic': {'precision': 92.0, 'recall': 47.92, 'support': 48}, 'trash': {'precision': 31.43, 'recall': 78.57, 'support': 14}}
+QUEUE7 DONE Sat Dec 12 08:53:13 PM CST 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sde        4.9G  3.9G  1.1G  79% /home/ma-user/work
+overlay          50G  4.5G   46G   9% /

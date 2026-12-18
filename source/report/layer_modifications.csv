@@ -1,0 +1,26 @@
+stage,block,conv,kind,structure,activation,params
+1,0,conv2,multi_scale,3x3 + 1x1->7x7,GELU,88224
+1,1,conv2,multi_scale,3x3 + 1x1->7x7,GELU,88224
+1,2,conv1,multi_scale,1x1 + 1x1->3x3,GELU,163968
+1,2,conv2,multi_scale,3x3 + 1x1->7x7,GELU,88224
+2,0,conv2,multi_scale,3x3 + 1x1->7x7,GELU,352576
+2,0,conv3,attention,CBAM (channel + spatial),ReLU (block output),99427
+2,1,conv2,multi_scale,3x3 + 1x1->7x7,GELU,352576
+2,2,conv2,multi_scale,3x3 + 1x1->7x7,GELU,352576
+2,2,conv3,attention,CBAM (channel + spatial),ReLU (block output),99427
+2,3,conv1,multi_scale,1x1 + 1x1->3x3,GELU,655616
+2,3,conv2,multi_scale,3x3 + 1x1->7x7,GELU,352576
+3,0,conv2,multi_scale,3x3 + 1x1->7x7,GELU,1409664
+3,1,conv2,multi_scale,3x3 + 1x1->7x7,GELU,1409664
+3,1,conv3,attention,CBAM (channel + spatial),ReLU (block output),395363
+3,2,conv2,multi_scale,3x3 + 1x1->7x7,GELU,1409664
+3,3,conv2,multi_scale,3x3 + 1x1->7x7,GELU,1409664
+3,4,conv2,multi_scale,3x3 + 1x1->7x7,GELU,1409664
+3,4,conv3,attention,CBAM (channel + spatial),ReLU (block output),395363
+3,5,conv1,multi_scale,1x1 + 1x1->3x3,GELU,2621952
+3,5,conv2,multi_scale,3x3 + 1x1->7x7,GELU,1409664
+4,0,conv2,multi_scale,3x3 + 1x1->7x7,GELU,5637376
+4,1,conv2,multi_scale,3x3 + 1x1->7x7,GELU,5637376
+4,1,conv3,attention,CBAM (channel + spatial),ReLU (block output),1577059
+4,2,conv1,multi_scale,1x1 + 1x1->3x3,GELU,10486784
+4,2,conv2,multi_scale,3x3 + 1x1->7x7,GELU,5637376

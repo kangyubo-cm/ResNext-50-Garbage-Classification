@@ -1,0 +1,53 @@
+================================================================================
+昇腾训练流程核对记录（逻辑验证；非正式实验结果）
+================================================================================
+生成时间：2026-12-12
+说明：本机无 torch_npu / NPU，无法真正跑昇腾。以下用 CPU 小规模验证训练与
+      评估代码的完整逻辑。所有数值均不作为报告中的正式结果。
+
+[1] 设备选择 src/utils.py::get_device()
+    - get_device("auto")  -> cuda:0（本机有 CUDA；昇腾镜像中 torch_npu 存在时返回 npu:0）
+    - get_device("cpu")   -> cpu
+    - get_device("npu")   -> 按预期抛 RuntimeError（本机无 torch_npu）
+    - 代码中 torch_npu 为惰性导入，CPU/CUDA 环境下不报错。
+    - 结论：训练/评估脚本 --device auto|npu|cpu 的设备选择分支正确。
+
+[2] 混合精度 src/utils.py::autocast_context() / make_grad_scaler()
+    - CPU 上 autocast 上下文为 no-op，未抛异常；GradScaler 使用 _DummyScaler。
+    - NPU 分支使用 torch.autocast(device_type="npu", dtype=torch.float16)，
+      GradScaler 使用 torch.npu.amp.GradScaler（不可用时回退 DummyScaler）。
+    - 结论：--amp 在 CPU 逻辑可跑；昇腾上需由镜像内的 torch_npu 实际验证。
+
+[3] 训练流程 train.py（CPU 1 epoch 全流程，输出 runs/_flow_check_train/）
+    - 参数量打印 26,774,064 (102.14 MB, float32)——此为改造早期构建的实测值；
+      最终模型参数量为 52,626,837 (200.75 MB)，见 report/model_summary.json。
+    - 每个 epoch 记录 train loss / top-1 / top-5 与 val loss / top-1 / top-5。
+    - 生成 best.pt 与 last.pt（含 model/optimizer/scheduler/epoch/best_top1/args）。
+    - 生成 metrics.csv、train.log、train_summary.json、training_curves.png。
+    - 训练结束自动加载 best.pt 在测试集评估，生成 test_metrics.json、
+      confusion_matrix.png、samples/ 正确/错误样例图。
+    - 结论：一次跑通，保存 checkpoint、训练曲线、混淆矩阵、样例图的逻辑正确。
+
+[4] 独立评估 evaluate.py（CPU，输出 runs/_flow_check_eval/）
+    - 正确加载 best.pt，校验 checkpoint 类别顺序与数据集一致。
+    - 输出 top-1 / top-5 / loss、分类别 precision/recall/F1/support。
+    - 输出 test_metrics.json、confusion_matrix.png、samples/correct_samples.png、
+      samples/wrong_samples.png（各含 4 张带真实/预测标签与置信度的样例）。
+    - 结论：top-1/top-5、分类别指标、混淆矩阵、正确/错误样例图全部产出。
+
+[5] topk 边界
+    - src/utils.py::accuracy() 将 maxk 限制为 min(5, 类别数=6)，6 类下 top-5 合法。
+
+[6] 昇腾上传包 ascend_bundle/hw2_ascend_bundle.tar.gz
+    - 包含：README.md、requirements*.txt、train.py、evaluate.py、smoke_test.py、
+      export_arch.py、src/ 全部源码、docs/昇腾运行说明.md、data/ 全部 2527 张图片、
+      pretrained/resnet50-11ad3fa6.pth 预训练权重、report/ 表格与说明。
+    - 大小约 132 MB；data 图片数核对为 2527（train 2275 + test 252）。
+    - 结论：训练所需代码、数据、预训练权重齐全。新增 check_requirements.py、
+      draw_report_figures.py 与重画后的矢量图后已重新打包。
+
+[7] 注意
+    - runs/local_sanity 的 2-epoch 本地试跑（其 train.log 显示 device=cuda:0，
+      并非 CPU）以及本次 CPU 1-epoch 流程检查，均只用于验证代码逻辑，
+      未写入实验报告的任何正式数值。
+================================================================================

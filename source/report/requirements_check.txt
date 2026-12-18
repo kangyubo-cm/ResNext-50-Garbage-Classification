@@ -1,0 +1,62 @@
+========================================================================
+作业2 模型要求核对报告  ResNext-50
+生成时间: 2026-12-18 13:25:54
+Python: 3.10.12  PyTorch: 2.7.1+cu126
+========================================================================
+
+[0] 模型命名
+[PASS] 模型类名: 类名 = ResNext50（题目要求命名 ResNext-50）
+[PASS] 模型文档标注 ResNet-50 改造: ResNext50.__doc__ 含 'ResNet-50' 说明
+
+[1] 多尺度卷积层（要求恰好 20 个）
+[PASS] MultiScaleConv 模块数: 实际 20
+[PASS] 多尺度层记录数: 实际 20
+[PASS] 多尺度位置唯一: 唯一 (stage,block,conv) 数 = 20
+[PASS] conv2 多尺度数: 实际 16（应为全部 16 个 conv2）
+[PASS] conv1 多尺度数: 实际 4（每 stage 最后一个 block）
+[PASS] conv1 选位常量: MS_CONV1_BLOCKS = [(1, 2), (2, 3), (3, 5), (4, 2)]
+[PASS] stage 1 最后一个 block 的 conv1 已改造: 实际 [(1, 2)]，期望 [(1, 2)]
+[PASS] stage 2 最后一个 block 的 conv1 已改造: 实际 [(2, 3)]，期望 [(2, 3)]
+[PASS] stage 3 最后一个 block 的 conv1 已改造: 实际 [(3, 5)]，期望 [(3, 5)]
+[PASS] stage 4 最后一个 block 的 conv1 已改造: 实际 [(4, 2)]，期望 [(4, 2)]
+
+[2] 多尺度层至少两种卷积核尺寸
+[PASS] 每个多尺度模块 >= 2 种卷积核: 核尺寸组合分布: {'1x1+3x3+7x7': 16, '1x1+3x3': 4}
+
+[3] 20 个多尺度层的激活函数替换为非 ReLU
+[PASS] 全部 20 层激活非 ReLU: 非 ReLU 层数 = 20/20，激活类型集合 = ['GELU']
+[PASS] 激活为 GELU: 实际激活类型: ['GELU']
+[PASS] 未改动 conv1 仍使用 ReLU: 标准 ConvBNReLU(conv1) 且带 ReLU 的层数 = 12（期望 16-4=12）
+
+[4] 注意力卷积层（要求恰好 5 个，且与多尺度不重叠）
+[PASS] AttnConv 模块数: 实际 5
+[PASS] 注意力层记录数: 实际 5
+[PASS] 5 个注意力层位置互不相同: 唯一位置数 = 5，[(2, 0, 'conv3'), (2, 2, 'conv3'), (3, 1, 'conv3'), (3, 4, 'conv3'), (4, 1, 'conv3')]
+[PASS] 注意力层选位常量: ATTN_CONV3_BLOCKS = [(2, 0), (2, 2), (3, 1), (3, 4), (4, 1)]
+[PASS] stage2 block0 conv3 含 CBAM: AttnConv + CBAM
+[PASS] stage2 block2 conv3 含 CBAM: AttnConv + CBAM
+[PASS] stage3 block1 conv3 含 CBAM: AttnConv + CBAM
+[PASS] stage3 block4 conv3 含 CBAM: AttnConv + CBAM
+[PASS] stage4 block1 conv3 含 CBAM: AttnConv + CBAM
+[PASS] CBAM 同时含通道与空间注意力: 每个 AttnConv 的 CBAM 均含 channel_attention + spatial_attention
+
+[5] 两个改动集合不重叠
+[PASS] 多尺度集合 ∩ 注意力集合 = 空: 交集为空
+[PASS] 改动层总数: 实际 25（20 + 5）
+[PASS] 48 个 bottleneck 卷积位置全部被正确划分: bottleneck 卷积位置共 48 个；改动 25 个，其余 23 个保持原结构
+
+[6] 分类任务
+[PASS] 输出类别数 = 6: fc.out_features = 6
+[PASS] 类别名与作业一致: ['cardboard', 'glass', 'metal', 'paper', 'plastic', 'trash']
+
+[7] 参数量
+[PASS] 总参数量 = 52,626,837: 实测 52,626,837，声明 52,626,837
+[PASS] 与 report/model_summary.json 一致: json: params=52,626,837, ms=20, attn=5
+    float32 模型大小: 200.755 MB
+
+[8] 前向输出形状（CPU）
+[PASS] 输出形状 = (1, 6): 实际 (1, 6)
+
+========================================================================
+结论: ALL CHECKS PASSED —— src/model.py 满足作业 2 全部模型改造要求。
+========================================================================

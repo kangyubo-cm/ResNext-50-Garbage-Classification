@@ -1,0 +1,96 @@
+{
+  "tag": "solo-res288_at288",
+  "test": {
+    "top1": 86.50793433189392,
+    "top5": 99.60317611694336,
+    "per_class": {
+      "cardboard": {
+        "precision": 95.12,
+        "recall": 97.5,
+        "f1": 96.3,
+        "support": 40
+      },
+      "glass": {
+        "precision": 94.0,
+        "recall": 94.0,
+        "f1": 94.0,
+        "support": 50
+      },
+      "metal": {
+        "precision": 90.7,
+        "recall": 95.12,
+        "f1": 92.86,
+        "support": 41
+      },
+      "paper": {
+        "precision": 85.71,
+        "recall": 91.53,
+        "f1": 88.52,
+        "support": 59
+      },
+      "plastic": {
+        "precision": 73.08,
+        "recall": 79.17,
+        "f1": 76.0,
+        "support": 48
+      },
+      "trash": {
+        "precision": 33.33,
+        "recall": 7.14,
+        "f1": 11.76,
+        "support": 14
+      }
+    },
+    "confusion_matrix": [
+      [
+        39,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        47,
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        39,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        54,
+        3,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        7,
+        38,
+        0
+      ],
+      [
+        2,
+        0,
+        2,
+        1,
+        8,
+        1
+      ]
+    ],
+    "macro_f1": 76.57
+  }
+}

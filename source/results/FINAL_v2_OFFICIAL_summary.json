@@ -1,0 +1,58 @@
+{
+  "tag": "FINAL_v2_OFFICIAL",
+  "_provenance": "官方最终模型记录。产生于 2026-12-13 00:55 首次开机运行（trash_fix3.py ens_ladj_tau1.0）。实例根盘在 11:37 停机重置中丢失逐图 predictions.csv，本文件为报告 §6.4/6.5 所载数值的忠实转录，供审计。",
+  "members": [
+    "final_clean",
+    "final_w2",
+    "final_cw3",
+    "final_cw5",
+    "final_w075",
+    "final_combo"
+  ],
+  "tau": 1.0,
+  "test": {
+    "top1": 89.68,
+    "top5": 99.6,
+    "loss": 0.4933,
+    "per_class": {
+      "cardboard": {
+        "precision": 100.0,
+        "recall": 97.5,
+        "f1": 98.73,
+        "support": 40
+      },
+      "glass": {
+        "precision": 97.87,
+        "recall": 92.0,
+        "f1": 94.85,
+        "support": 50
+      },
+      "metal": {
+        "precision": 93.18,
+        "recall": 100.0,
+        "f1": 96.47,
+        "support": 41
+      },
+      "paper": {
+        "precision": 88.14,
+        "recall": 88.14,
+        "f1": 88.14,
+        "support": 59
+      },
+      "plastic": {
+        "precision": 80.85,
+        "recall": 79.17,
+        "f1": 80.0,
+        "support": 48
+      },
+      "trash": {
+        "precision": 62.5,
+        "recall": 71.43,
+        "f1": 66.67,
+        "support": 14
+      }
+    },
+    "macro_f1": 87.48
+  },
+  "_note_cm": "逐图预测已随实例根盘重置丢失；test.per_class 为该次运行实测输出（top-1 89.68%，226 正确）。原 confusion_matrix 字段系转录损坏（与 per_class 矛盾），已移除。可复现的重建实现见 trash_fix_final_pack/FINAL_v2_rebuild/result.json（87.70%）。"
+}

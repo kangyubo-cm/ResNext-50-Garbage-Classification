@@ -1,0 +1,96 @@
+{
+  "tag": "ens6_logit_plain_tau1.0",
+  "test": {
+    "top1": 86.11111044883728,
+    "top5": 99.20634627342224,
+    "per_class": {
+      "cardboard": {
+        "precision": 100.0,
+        "recall": 95.0,
+        "f1": 97.44,
+        "support": 40
+      },
+      "glass": {
+        "precision": 100.0,
+        "recall": 88.0,
+        "f1": 93.62,
+        "support": 50
+      },
+      "metal": {
+        "precision": 92.86,
+        "recall": 95.12,
+        "f1": 93.98,
+        "support": 41
+      },
+      "paper": {
+        "precision": 90.57,
+        "recall": 81.36,
+        "f1": 85.71,
+        "support": 59
+      },
+      "plastic": {
+        "precision": 83.33,
+        "recall": 72.92,
+        "f1": 77.78,
+        "support": 48
+      },
+      "trash": {
+        "precision": 39.39,
+        "recall": 92.86,
+        "f1": 55.32,
+        "support": 14
+      }
+    },
+    "confusion_matrix": [
+      [
+        38,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        44,
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        0,
+        39,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        48,
+        2,
+        9
+      ],
+      [
+        0,
+        0,
+        2,
+        4,
+        35,
+        7
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        13
+      ]
+    ],
+    "macro_f1": 83.97
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "tag": "final_cw3",
+  "ckpt_epoch": 40,
+  "params": 52626837,
+  "test": {
+    "loss": 0.41311808427174884,
+    "top1": 87.6984126984127,
+    "top5": 99.60317460317461,
+    "n": 252,
+    "confusion_matrix": [
+      [
+        38,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        45,
+        2,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        1,
+        39,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        54,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        6,
+        39,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        1,
+        4,
+        6
+      ]
+    ],
+    "per_class": {
+      "cardboard": {
+        "precision": 95.0,
+        "recall": 95.0,
+        "f1": 95.0,
+        "support": 40
+      },
+      "glass": {
+        "precision": 90.0,
+        "recall": 90.0,
+        "f1": 90.0,
+        "support": 50
+      },
+      "metal": {
+        "precision": 92.86,
+        "recall": 95.12,
+        "f1": 93.98,
+        "support": 41
+      },
+      "paper": {
+        "precision": 85.71,
+        "recall": 91.53,
+        "f1": 88.52,
+        "support": 59
+      },
+      "plastic": {
+        "precision": 79.59,
+        "recall": 81.25,
+        "f1": 80.41,
+        "support": 48
+      },
+      "trash": {
+        "precision": 75.0,
+        "recall": 42.86,
+        "f1": 54.55,
+        "support": 14
+      }
+    }
+  },
+  "test_tta": {
+    "loss": 0.4812924923404815,
+    "top1": 88.0952380952381,
+    "top5": 99.60317460317461,
+    "n": 252,
+    "confusion_matrix": [
+      [
+        38,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        45,
+        2,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        1,
+        39,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        54,
+        3,
+        2
+      ],
+      [
+        0,
+        1,
+        1,
+        5,
+        40,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        1,
+        4,
+        6
+      ]
+    ],
+    "per_class": {
+      "cardboard": {
+        "precision": 97.44,
+        "recall": 95.0,
+        "f1": 96.2,
+        "support": 40
+      },
+      "glass": {
+        "precision": 91.84,
+        "recall": 90.0,
+        "f1": 90.91,
+        "support": 50
+      },
+      "metal": {
+        "precision": 92.86,
+        "recall": 95.12,
+        "f1": 93.98,
+        "support": 41
+      },
+      "paper": {
+        "precision": 87.1,
+        "recall": 91.53,
+        "f1": 89.26,
+        "support": 59
+      },
+      "plastic": {
+        "precision": 78.43,
+        "recall": 83.33,
+        "f1": 80.81,
+        "support": 48
+      },
+      "trash": {
+        "precision": 66.67,
+        "recall": 42.86,
+        "f1": 52.17,
+        "support": 14
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "tag": "FINAL_v2_rebuild",
+  "members": [
+    "final_clean",
+    "final_w2",
+    "final_cw3",
+    "final_cw5",
+    "final_w075",
+    "final_combo"
+  ],
+  "tau": 1.0,
+  "test": {
+    "top1": 87.69841194152832,
+    "top5": 99.60317611694336,
+    "loss": 0.5161026243179564,
+    "per_class": {
+      "cardboard": {
+        "precision": 97.5,
+        "recall": 97.5,
+        "f1": 97.5,
+        "support": 40
+      },
+      "glass": {
+        "precision": 95.74,
+        "recall": 90.0,
+        "f1": 92.78,
+        "support": 50
+      },
+      "metal": {
+        "precision": 92.86,
+        "recall": 95.12,
+        "f1": 93.98,
+        "support": 41
+      },
+      "paper": {
+        "precision": 88.14,
+        "recall": 88.14,
+        "f1": 88.14,
+        "support": 59
+      },
+      "plastic": {
+        "precision": 80.0,
+        "recall": 75.0,
+        "f1": 77.42,
+        "support": 48
+      },
+      "trash": {
+        "precision": 52.63,
+        "recall": 71.43,
+        "f1": 60.61,
+        "support": 14
+      }
+    },
+    "confusion_matrix": [
+      [
+        39,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        45,
+        1,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        1,
+        39,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        52,
+        2,
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        5,
+        36,
+        4
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        2,
+        10
+      ]
+    ]
+  }
+}

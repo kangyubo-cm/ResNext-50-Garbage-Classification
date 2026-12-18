@@ -1,0 +1,17 @@
+{
+  "total_params": 52626837,
+  "trainable_params": 52626837,
+  "size_mb_float32": 200.755,
+  "num_classes": 6,
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "num_conv_layers": 104,
+  "num_multiscale_layers": 20,
+  "num_attention_layers": 5
+}
