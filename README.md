@@ -44,7 +44,7 @@ source/                       all source code, results and docs (extracted from 
 └── README.md                 detailed Chinese documentation
 ```
 
-The submitted archive `源代码+组号04.rar` is provided as a release attachment on the [Releases](../../releases) page (not committed as an archive).
+The submitted archive (original file name `源代码+组号04.rar`, uploaded as `SourceCode_Group04.rar`) is provided as an attachment on the [Releases](../../releases/tag/v1.0) page (not committed as an archive).
 
 ## Reproduce
 
