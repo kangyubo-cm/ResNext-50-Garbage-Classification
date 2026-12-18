@@ -34,6 +34,7 @@ Final model: top-1 **89.68%**, top-5 **99.60%**, macro-F1 **87.48**, trash recal
 ```
 README.md                     this file
 实验报告+组号04.pdf            final report (Chinese, 15 pages)
+data/                         the dataset: train/ (2275) + test/ (252), 6 classes
 source/                       all source code, results and docs (extracted from the submitted archive)
 ├── src/model.py              ResNext-50 model definition
 ├── final_run.py              label fix + final_orig / final_clean training & evaluation
@@ -44,7 +45,20 @@ source/                       all source code, results and docs (extracted from 
 └── README.md                 detailed Chinese documentation
 ```
 
-The submitted archive (original file name `源代码+组号04.rar`, uploaded as `SourceCode_Group04.rar`) is provided as an attachment on the [Releases](../../releases/tag/v1.0) page (not committed as an archive).
+The submitted archive (original file name `源代码+组号04.rar`, uploaded as `SourceCode_Group04.rar`) is provided as an attachment on the [Releases](../../releases/tag/v1.0) page (not committed as an archive). The original dataset archive (`Garbage classification.zip`) is attached there as `Garbage_classification.zip`.
+
+## Dataset
+
+2527 images, 6 classes (cardboard, glass, metal, paper, plastic, trash), split as in the original distribution: 2275 train + 252 test. `data/` keeps the **original labels as provided** (train: plastic 434 / trash 123). Note the annotation-convention drift: snack soft packaging is labeled `trash` in the training split but `plastic` in the test split — the training labels are corrected by the pipeline (`source/relabel_list.csv`, 74 images trunk → plastic) at run time, the test labels are never touched.
+
+| class | train | test |
+|---|---:|---:|
+| cardboard | 363 | 40 |
+| glass | 451 | 50 |
+| metal | 369 | 41 |
+| paper | 535 | 59 |
+| plastic | 434 | 48 |
+| trash | 123 | 14 |
 
 ## Reproduce
 
